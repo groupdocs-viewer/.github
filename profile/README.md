@@ -17,7 +17,7 @@
 
 ## Latest Viewer News & Updates
 * **NEW:** Released [GroupDocs.Viewer for Python via .NET 26.11](https://releases.groupdocs.com/viewer/python-net/release-notes/) on [PyPI](https://pypi.org/project/groupdocs-viewer-net/), on the 26.10 engine and .NET 10: a `groupdocs-viewer` command opens a document or a folder in the browser, a running render can be cancelled, pages render to memory through Python functions, and a licence that cannot be applied raises `LicenseError`.
-* Released [GroupDocs.Viewer.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) render and inspect documents **locally**: files never leave your machine. [Get started](https://docs.groupdocs.com/viewer/mcp/).
+* Released [GroupDocs.Viewer.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) render and inspect documents **locally**: files never leave your machine. [Get started](https://products.groupdocs.com/viewer/mcp/).
 * Published [GroupDocs.Viewer 26.10](https://www.nuget.org/packages/GroupDocs.Viewer/) for .NET on NuGet: builds for .NET 8 and .NET 10, CAD layers that can be shown and hidden in HTML output without rendering again, and patched cryptography packages.
 * Published GroupDocs.Viewer 26.9 for [Java](https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-viewer/26.9/) and for [Node.js via Java](https://www.npmjs.com/package/@groupdocs/groupdocs.viewer): OFD documents, PDF annotations that are hidden by default, page numbering for Word documents, and their resolution when rendered to images.
 
@@ -121,7 +121,7 @@ dnx GroupDocs.Viewer.Mcp --yes
 > "Render page 1 of report.pdf and show me the image."
 > "How many pages does contract.docx have, and what size is each page?"
 
-📘 [MCP documentation](https://docs.groupdocs.com/viewer/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp)
+🌐 [Product page](https://products.groupdocs.com/viewer/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/viewer/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Viewer.Mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ### Business Use-Cases
 * **Document portals:** Show uploaded files in the browser, whatever program made them.
